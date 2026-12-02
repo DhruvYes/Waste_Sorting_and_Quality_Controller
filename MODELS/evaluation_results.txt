@@ -1,0 +1,36 @@
+=================================================================
+OVERALL HELD-OUT TEST ACCURACY: 84.83%
+=================================================================
+
+PER-CLASS CLASSIFICATION REPORT (Precision, Recall, F1):
+              precision    recall  f1-score   support
+
+     battery     0.8143    0.9500    0.8769        60
+  biological     0.9048    0.9500    0.9268        60
+   cardboard     0.8947    0.8500    0.8718        60
+     clothes     0.9344    0.9500    0.9421        60
+       glass     0.8136    0.8000    0.8067        60
+       metal     0.7746    0.9167    0.8397        60
+       paper     0.8444    0.6333    0.7238        60
+     plastic     0.7647    0.6500    0.7027        60
+       shoes     0.9667    0.9667    0.9667        60
+       trash     0.7778    0.8167    0.7967        60
+
+    accuracy                         0.8483       600
+   macro avg     0.8490    0.8483    0.8454       600
+weighted avg     0.8490    0.8483    0.8454       600
+
+
+CONFUSION MATRIX (Rows: True, Cols: Predicted):
+              batt  biol  card  clot  glas  meta  pape  plas  shoe  tras
+battery         57     0     0     0     0     3     0     0     0     0
+biological       0    57     0     0     1     0     0     0     0     2
+cardboard        1     0    51     0     0     2     4     2     0     0
+clothes          0     0     0    57     0     0     2     0     0     1
+glass            1     2     0     0    48     3     0     5     0     1
+metal            1     0     0     0     2    55     0     1     0     1
+paper            2     3     4     3     0     3    38     2     0     5
+plastic          5     0     1     1     6     4     1    39     0     3
+shoes            0     1     0     0     0     0     0     0    58     1
+trash            3     0     1     0     2     1     0     2     2    49
+=================================================================
